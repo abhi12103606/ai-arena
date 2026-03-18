@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+.npm/
+
+# Wrangler build output
+.wrangler/
+dist/
+worker.js.map
+
+# Environment & secrets — NEVER commit these!
+.dev.vars
+.env
+.env.local
+.env.production
+*.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*

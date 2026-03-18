@@ -1,0 +1,31 @@
+{
+  "name": "ai-arena",
+  "version": "1.0.0",
+  "description": "Compare every major AI model side-by-side in real-time. Powered by Cloudflare Workers.",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail",
+    "secrets": "node scripts/set-secrets.js"
+  },
+  "devDependencies": {
+    "wrangler": "^3.95.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "comparison",
+    "cloudflare-workers",
+    "gpt4",
+    "claude",
+    "gemini",
+    "llama",
+    "mistral"
+  ],
+  "author": "",
+  "license": "MIT"
+}
